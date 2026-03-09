@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Estudos\\C\u002B\u002B\\codigo_fonte\\logic_project\\Ex03\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABCD9585-8C25-4924-BECD-FCDCBF110687}|Ex03.vcxproj|D:\\Estudos\\C\u002B\u002B\\codigo_fonte\\logic_project\\Ex03\\Ex03.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{ABCD9585-8C25-4924-BECD-FCDCBF110687}|Ex03.vcxproj|solutionrelative:Ex03.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ex03.cpp",
+              "DocumentMoniker": "D:\\Estudos\\C\u002B\u002B\\codigo_fonte\\logic_project\\Ex03\\Ex03.cpp",
+              "RelativeDocumentMoniker": "Ex03.cpp",
+              "ToolTip": "D:\\Estudos\\C\u002B\u002B\\codigo_fonte\\logic_project\\Ex03\\Ex03.cpp",
+              "RelativeToolTip": "Ex03.cpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-09T10:12:23.249Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
